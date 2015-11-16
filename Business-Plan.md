@@ -1,9 +1,9 @@
-## Validate Market
+### Validate Market
 
-## Capture Data
+### Capture Data
 
-## Interact with Customer
+### Interact with Customer
 
-## Identify Early adopters
+### Identify Early adopters
 
-## Raise Money
+### Raise Money
